@@ -270,7 +270,9 @@ export default async function HomePage() {
                 <li key={name} className="relative min-w-0 pl-9 lg:pl-0 lg:pt-12">
                   <span aria-hidden="true" className="absolute left-0 top-1 h-[15px] w-[15px] rotate-45 border border-carbon bg-bone lg:top-0" />
                   <span aria-hidden="true" className={`absolute left-[3px] top-[8px] h-[7px] w-[7px] rotate-45 bg-carbon lg:top-[4px] lg:left-[4px] ${i === 6 ? "bg-earth-deep" : ""}`} />
-                  <h3 className="display display-sm">{name}</h3>
+                  <h3 className="display display-sm !text-[clamp(1rem,1.45vw,1.35rem)] [overflow-wrap:anywhere]">
+  {name}
+</h3>
                   <p className="mt-2 text-sm text-stone lg:pr-2">{text}</p>
                 </li>
               ))}
