@@ -19,7 +19,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
 
   return (
     <>
-      <section className="relative bg-carbon pt-32 lg:pt-44">
+      <section className="relative bg-carbon pt-32 pb-20 lg:pt-44 lg:pb-28">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
             <h1 className="display display-lg lg:col-span-8">
