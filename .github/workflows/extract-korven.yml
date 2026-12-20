@@ -1,0 +1,62 @@
+
+name: Extract KORVEN Website Files
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract website ZIP
+        run: |
+          ZIP_FILE="korven.zip"
+
+          if [ ! -f "$ZIP_FILE" ]; then
+            echo "ZIP file not found in repository root."
+            exit 1
+          fi
+
+          mkdir -p extracted
+
+          unzip -o "$ZIP_FILE" -d extracted
+
+          # Detect whether ZIP contains one parent folder
+          FIRST_LEVEL=$(find extracted -mindepth 1 -maxdepth 1 -type d | wc -l)
+          FILE_COUNT=$(find extracted -mindepth 1 -maxdepth 1 -type f | wc -l)
+
+          if [ "$FIRST_LEVEL" -eq 1 ] && [ "$FILE_COUNT" -eq 0 ]; then
+            SOURCE_DIR=$(find extracted -mindepth 1 -maxdepth 1 -type d | head -n 1)
+          else
+            SOURCE_DIR="extracted"
+          fi
+
+          # Copy files, including hidden files
+          cp -a "$SOURCE_DIR"/. .
+
+          # Remove temporary extraction directory
+          rm -rf extracted
+
+          # Remove uploaded archive after extraction
+          rm -f "$ZIP_FILE"
+
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Extract KORVEN website project files"
+            git push
+          fi
