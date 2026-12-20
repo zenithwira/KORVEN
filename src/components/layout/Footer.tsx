@@ -94,7 +94,7 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col gap-4 border-t border-bone/10 pt-6 text-sm text-bone/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} KORVEN. All rights reserved.</p>
-          <p className="text-bone/70">Made by <a href="https://wira-rho.vercel.app/" target="_blank" rel="noopener noreferrer" className="ulink text-bone">WIRA</a>.</p>
+          <p className="text-bone/70">Made by <a href="https://wira-cyan.vercel.app/" target="_blank" rel="noopener noreferrer" className="ulink text-bone">WIRA</a>.</p>
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             <li>
               <Link href="/privacy" className="ulink py-1">
