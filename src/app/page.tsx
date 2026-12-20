@@ -267,7 +267,7 @@ export default async function HomePage() {
             <span aria-hidden="true" className="grow-y absolute bottom-2 left-[7px] top-2 w-px bg-carbon/50 lg:hidden" />
             <ol className="grid gap-9 lg:grid-cols-7 lg:gap-5">
               {journey.map(([name, text], i) => (
-                <li key={name} className="relative pl-9 lg:pl-0 lg:pt-12">
+                <li key={name} className="relative min-w-0 pl-9 lg:pl-0 lg:pt-12">
                   <span aria-hidden="true" className="absolute left-0 top-1 h-[15px] w-[15px] rotate-45 border border-carbon bg-bone lg:top-0" />
                   <span aria-hidden="true" className={`absolute left-[3px] top-[8px] h-[7px] w-[7px] rotate-45 bg-carbon lg:top-[4px] lg:left-[4px] ${i === 6 ? "bg-earth-deep" : ""}`} />
                   <h3 className="display display-sm">{name}</h3>
