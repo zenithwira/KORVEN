@@ -123,10 +123,12 @@ export default function AboutPage() {
       {/* Collaboration */}
       <section className="bg-bone-2 text-carbon">
         <div className="mx-auto grid max-w-[1600px] gap-12 px-5 py-24 sm:px-8 lg:grid-cols-12 lg:px-12 lg:py-36">
-          <Reveal className="lg:col-span-5">
-            <h2 className="display display-lg !text-[clamp(2rem,4.8vw,4.4rem)]">Collaboration, plainly.</h2>
-          </Reveal>
-          <div className="lg:col-span-6 lg:col-start-7">
+<Reveal className="min-w-0 lg:col-span-5">
+  <h2 className="display display-lg !text-[clamp(2rem,3.6vw,3.4rem)] max-w-[10ch]">
+    Collaboration, plainly.
+  </h2>
+</Reveal>
+<div className="min-w-0 lg:col-span-6 lg:col-start-7">
             <ul className="border-t border-carbon/30">
               {[
                 ["Clear briefs", "We ask early so there are fewer surprises later."],
