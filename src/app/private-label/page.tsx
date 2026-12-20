@@ -230,10 +230,12 @@ export default function PrivateLabelPage() {
       {/* FAQ */}
       <section className="bg-carbon">
         <div className="mx-auto grid max-w-[1600px] gap-12 px-5 py-24 sm:px-8 lg:grid-cols-12 lg:px-12 lg:py-36">
-          <Reveal className="lg:col-span-4">
-            <h2 className="display display-lg !text-[clamp(2rem,4.2vw,3.8rem)]">Frequently asked questions.</h2>
-          </Reveal>
-          <div className="border-t border-bone/20 lg:col-span-8">
+          <Reveal className="min-w-0 lg:col-span-4">
+  <h2 className="display display-lg !text-[clamp(2rem,3.2vw,3rem)] max-w-[11ch]">
+    Frequently asked questions.
+  </h2>
+</Reveal>
+<div className="min-w-0 border-t border-bone/20 lg:col-span-8">
             {faqs.map(([q, a]) => (
               <details key={q} className="group border-b border-bone/20">
                 <summary className="flex min-h-16 cursor-pointer items-center justify-between gap-6 py-5 text-lg font-medium">
