@@ -96,7 +96,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
               .
             </p>
             <p className="mt-8 border-t border-bone/15 pt-5 text-xs text-ash">
-              Website made by <a href="https://wira-rho.vercel.app/" target="_blank" rel="noopener noreferrer" className="ulink text-bone">WIRA</a>.
+              Website made by <a href="https://wira-cyan.vercel.app/" target="_blank" rel="noopener noreferrer" className="ulink text-bone">WIRA</a>.
             </p>
           </aside>
 
